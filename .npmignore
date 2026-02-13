@@ -1,0 +1,25 @@
+# Ignore the source code (User only needs dist)
+src
+
+# Ignore configuration files
+tsup.config.ts
+tsconfig.json
+vitest.config.ts
+.eslintrc.js
+.prettierrc
+
+# Ignore Git files
+.git
+.github
+.gitignore
+
+# Ignore Testing
+coverage
+*.test.ts
+*.test.tsx
+*.spec.ts
+
+# Ignore Logs and OS files
+node_modules
+.DS_Store
+*.log
